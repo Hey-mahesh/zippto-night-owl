@@ -38,7 +38,7 @@ fig,ax=plt.subplots(figsize=(6.6,2.1)); ax.plot(nd.d,nd.orders,color=B,lw=1.6,la
 
 links="".join(f"<b>{l}:</b> <a href='{os.environ[k]}'>{os.environ[k]}</a><br>" for l,k in (("Repo","REPO_URL"),("Dashboard","DASHBOARD_URL")) if os.environ.get(k))
 memo=f"""<section class=memo><h1>Night delivery: keep two cities, end the free fee</h1>
-<p class=meta>To: CFO, Zippto &nbsp;|&nbsp; From: Aditya Bhopale &nbsp;|&nbsp; Data: 28 September to 22 November 2026<br>{links}</p>
+<p class=meta>To: CFO, Zippto &nbsp;|&nbsp; From: Mahesh Phand &nbsp;|&nbsp; Data: 28 September to 22 November 2026<br>{links}</p>
 <p><b>Decision.</b> Charge every night customer the ₹25 fee. Keep nights in Bengaluru, keep Mumbai on an 8-week trial, and stop nights in Gurugram and Hyderabad. On the last 8 weeks' numbers, this turns a loss of {lk(-now.cm_total)} into a contribution of about {lk(plan)}.</p>
 <p><b>You are right that nights burn cash.</b> Each night order lost {m(21.52)} after all costs, while each day order made {m(97.17)}. Growth is right that customers come back, but free delivery did not create that habit.</p>
 <h3>Evidence</h3>

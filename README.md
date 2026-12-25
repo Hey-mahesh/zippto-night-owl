@@ -5,7 +5,7 @@ Does midnight-to-4 AM delivery burn cash or build a habit? India AI Open, Round 
 **Answer:** Nights lost ₹21.52 per order. Charge everyone the ₹25 fee, keep Bengaluru, put Mumbai on trial, and stop nights in Gurugram and Hyderabad. Free delivery's lift faded from 37% to about 0% in 8 weeks.
 
 - **Report:** [report/Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf) (page 1 is the CFO memo)
-- **Dashboard:** ADD YOUR STREAMLIT LINK HERE
+- **Dashboard:** https://zipptonightowlapp.streamlit.app/
 
 ## Run it
 
