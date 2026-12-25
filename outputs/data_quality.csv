@@ -1,0 +1,18 @@
+check,rows,action
+Raw rows,340249,
+UTC timestamps converted to IST,102224,converted
+Non-standard city spellings fixed,102359,mapped
+Duplicate rows removed,3702,removed
+  of which exact copies,1133,
+  of which same order in UTC and IST,1547,
+Rows after de-duplication,336547,
+Test orders removed (raw rows),917,
+Test orders removed (after de-dup),900,removed
+Clean event rows,335647,
+Refund rows split out,10005,linked to parent
+Refunds of night orders,1357,
+Refund rows that look like night by own timestamp,2946,
+Cancelled rows excluded,8661,excluded
+Delivered orders,316981,
+Night orders if UTC were NOT converted,27289,
+Night orders (correct),29343,

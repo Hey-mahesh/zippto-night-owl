@@ -1,0 +1,3 @@
+experiment_group,orders,gmv,discount,fee,net_revenue,rider,packaging,cm_before_store,store_cost,cm
+control,13589,474.542722,10.973261,25.0,126.985281,58.0,7.0,61.985281,70.300204,-8.314923
+free_delivery,15754,475.535941,10.725105,0.0,102.258384,58.0,7.0,37.258384,70.172053,-32.913669
